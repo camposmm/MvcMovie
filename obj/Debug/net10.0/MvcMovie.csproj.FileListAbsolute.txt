@@ -364,3 +364,4 @@ C:\Users\mmcds\OneDrive\Área de Trabalho\MvcMovie\bin\Debug\net10.0\runtimes\wi
 C:\Users\mmcds\OneDrive\Área de Trabalho\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.AssemblyReference.cache
 C:\Users\mmcds\OneDrive\Área de Trabalho\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.Up2Date
 C:\Users\mmcds\OneDrive\Área de Trabalho\MvcMovie\obj\Debug\net10.0\compressed\8151r5ozgn-{0}-dkybalk97h-dkybalk97h.gz
+C:\Users\mmcds\OneDrive\Área de Trabalho\MvcMovie\obj\Debug\net10.0\MvcMovie.sourcelink.json
